@@ -12,6 +12,7 @@
         <nav>
             <a href="index.php">Басты бет</a>
             <a href="catalog.php">Каталог</a>
+            <a href="my_orders.php">Тапсырыстарым</a>
             <a href="login.php">Кіру</a>
         </nav>
     </header>
